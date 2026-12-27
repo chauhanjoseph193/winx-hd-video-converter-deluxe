@@ -62,3 +62,4 @@ Adopt one habit from day one: confirm the output profile before you hit convert,
 Winx HD Video Converter Deluxe is a product of Digiarty Software. Product names and trademarks belong to their respective owners. Behaviour and available options can differ between releases, so check the version you have installed.
 
 <!-- m:fe5350d37b -->
+
